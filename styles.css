@@ -342,21 +342,11 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
    ========================================================= */
 .contact {
   margin-top: var(--gap);
-  padding-block: var(--gap) clamp(3rem, 8vh, 5rem);
+  padding-block: 2rem;
   border-top: 1px solid var(--rule);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem;
 }
 .contact > .mono { color: var(--muted); }
-.contact__big {
-  display: block; margin: 1.5rem 0 3rem;
-  font-family: var(--serif);
-  font-size: clamp(3.25rem, 11vw, 11rem);
-  line-height: .9; letter-spacing: -0.045em;
-  font-variation-settings: "opsz" 144, "wght" 300;
-  transition: color .4s var(--ease);
-}
-.contact__big em { color: var(--accent); }
-.contact__arrow { display: inline-block; margin-left: .15em; transition: transform .5s var(--ease); }
-.contact__big:hover .contact__arrow { transform: translateX(.2em) rotate(-45deg); }
 .contact__links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
 .contact__links a {
   display: inline-block; padding: .6rem 1rem; border: 1px solid var(--rule-soft); border-radius: 999px;
